@@ -15,12 +15,12 @@ RPMsg Static Endpoint
 ..  image:: ../images/design/img/coprocessor-rpmsg-static-ep.png
    :width: 100%
 
-Binding Endpoint Dynamically with Name Service
+Binding Endpoint Dynamically With Name Service
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 ..  image:: ../images/design/img/coprocessor-rpmsg-ns.png
    :width: 100%
 
-Creating Endpoint Dynamically with Name Service
+Creating Endpoint Dynamically With Name Service
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 ..  image:: ../images/design/img/coprocessor-rpmsg-ns-dynamic.png
    :width: 100%
